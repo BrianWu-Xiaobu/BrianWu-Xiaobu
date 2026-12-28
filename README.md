@@ -1,6 +1,6 @@
 # Hi, I'm Brian（小布） 👋
 
-[![点击访问 Brian（小布）的个人网站，查看项目和文章](./assets/personal-website.webp)](https://brianwu-xiaobu.github.io/personal-website/)
+[![访问 Brian（小布）的个人网站，查看个人介绍、工作经历和项目](./assets/personal-website.webp?v=2)](https://brianwu-xiaobu.github.io/personal-website/intro.html)
 
 ## ⭐ Featured projects
 
