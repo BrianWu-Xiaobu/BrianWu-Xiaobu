@@ -1,4 +1,4 @@
-# Hi, I'm Brian（小布） 👋
+# Hi, I'm Brian 👋
 
 [![访问 Brian（小布）的个人网站，查看个人介绍、工作经历和项目](./assets/personal-website.webp?v=2)](https://brianwu-xiaobu.github.io/personal-website/intro.html)
 
